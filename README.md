@@ -14,7 +14,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Linux-d65d0e?style=for-the-badge&logo=linux&logoColor=282828" width="105"/>
   <img src="https://img.shields.io/badge/Rust-d65d0e?style=for-the-badge&logo=rust&logoColor=282828" width="95"/>
-  <img src="https://img.shields.io/badge/Zig-d65d0e?style=for-the-badge&logo=zig&logoColor=282828" width="95"/>
+  <img src="https://img.shields.io/badge/Zig-d65d0e?style=for-the-badge&logo=zig&logoColor=282828" width="75"/>
   <img src="https://img.shields.io/badge/Python-d65d0e?style=for-the-badge&logo=python&logoColor=282828" width="105"/>
   <img src="https://img.shields.io/badge/Android-d65d0e?style=for-the-badge&logo=android&logoColor=282828" width="105"/>
   <img src="https://img.shields.io/badge/TypeScript-d65d0e?style=for-the-badge&logo=typescript&logoColor=282828" width="105"/>
