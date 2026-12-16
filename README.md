@@ -13,10 +13,10 @@
 <!-- Tech Stack -->
 <p align="center">
   <img src="https://img.shields.io/badge/Linux-d65d0e?style=for-the-badge&logo=linux&logoColor=282828" width="105"/>
-  <img src="https://img.shields.io/badge/Rust-d65d0e?style=for-the-badge&logo=rust&logoColor=282828" width="95"/>
+  <img src="https://img.shields.io/badge/Rust-d65d0e?style=for-the-badge&logo=rust&logoColor=282828" width="105"/>
   <img src="https://img.shields.io/badge/Python-d65d0e?style=for-the-badge&logo=python&logoColor=282828" width="105"/>
-  <img src="https://img.shields.io/badge/Android-d65d0e?style=for-the-badge&logo=android&logoColor=282828" width="115"/>
-  <img src="https://img.shields.io/badge/JavaScript-d65d0e?style=for-the-badge&logo=javascript&logoColor=282828" width="125"/>
+  <img src="https://img.shields.io/badge/Android-d65d0e?style=for-the-badge&logo=android&logoColor=282828" width="105"/>
+  <img src="https://img.shields.io/badge/JavaScript-d65d0e?style=for-the-badge&logo=javascript&logoColor=282828" width="105"/>
 </p>
 
 <br/>
