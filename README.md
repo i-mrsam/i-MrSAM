@@ -19,15 +19,8 @@
   <img src="https://img.shields.io/badge/Kotlin-d65d0e?style=for-the-badge&logo=kotlin&logoColor=282828" width="95"/>
   <img src="https://img.shields.io/badge/TypeScript-d65d0e?style=for-the-badge&logo=typescript&logoColor=282828" width="105"/>
 </p>
-
 <br/>
 
-<!-- Security Clearance & PGP -->
-<div align="center">
-  <pre><code>[+] PGP Fingerprint : <b>732B CDDA D8A9 01EF 42CE  0BE1 05D4 486F ECF1 EAA1</b>
-[+] Key Algorithm   : <b>Ed25519 (ECC)</b> | Status: <b>VERIFIED</b></code></pre>
-</div>
-<!-- Security & Contact Clearance -->
 <br/>
 <div align="center">
   <a href="https://t.me/i_MrSAM" target="_blank">
