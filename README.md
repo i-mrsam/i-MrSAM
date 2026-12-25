@@ -47,6 +47,6 @@
   <img src="https://img.shields.io/badge/Status-Active%20&%20Updated-FF5500?style=for-the-badge" alt="Status Badge" />
   <img src="https://mrdexter.ir/svg/TheCoffee.svg" alt="Coffee SVG" />
 
-  <img src="assets/eyna.svg" width="99%" alt="AI Systems Security & QA Architect" />
+  <img src="assets/eyna.svg" width="99%" alt="AI Systems Architecture" />
   
 </div>
