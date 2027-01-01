@@ -52,7 +52,7 @@
 </p>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=4000&pause=1500&color=282828&center=true&vCenter=true&multiline=true&width=750&height=120&lines=The+only+truly+secure+system+is+one+that+is+powered+off%2C;cast+in+a+block+of+concrete%2C+and+sealed+in+a+lead-lined+room;with+armed+guards%E2%80%94and+even+then+I+have+my+doubts.;It's+not+a+matter+of+if+you+get+hacked%2C+it's+a+matter+of+when.;There+are+only+two+types+of+companies%3A+those+that+have+been;hacked%2C+and+those+that+don't+know+it+yet." alt="Hacker Quotes" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=4000&pause=1500&color=F7931A&center=true&vCenter=true&multiline=true&width=750&height=120&lines=The+only+truly+secure+system+is+one+that+is+powered+off%2C;cast+in+a+block+of+concrete%2C+and+sealed+in+a+lead-lined+room;with+armed+guards%E2%80%94and+even+then+I+have+my+doubts.;It's+not+a+matter+of+if+you+get+hacked%2C+it's+a+matter+of+when.;There+are+only+two+types+of+companies%3A+those+that+have+been;hacked%2C+and+those+that+don't+know+it+yet." alt="Hacker Quotes" />
 </div>
 
 </div>
