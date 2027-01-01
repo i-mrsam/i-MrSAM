@@ -51,12 +51,12 @@
   <img src="./assets/mrsam-icons.svg" alt="Mr. SAM Icons" width="100%">
 </p>
 
-> “Ԏнє συℓу ԏяᑎℓу Տєɕᑎяє ՏуՏԏєᗰ ιՏ συє ԏнαԏ ιՏ ᗪσᗯєяєq σᖴᖴ, ɕαՏԏ ιυ α ρℓσɕк σᖴ ɕσυɕяєԏє, αυq Տєαℓєq ιυ α ℓєαq-ℓιυєq яσσᗰ ᗯιԏн αяᗰєq ցᑎαяqՏ—αυq єᐯєυ ԏнєυ I нαᐯє ᗰу qσᑎρԏՏ.“
+```console
+root@i-mrsam:~# cat quotes.txt
 
-## «ℑ𝔱’𝔖 𝔲𝔬𝔱 𝔞 𝔐𝔞𝔱𝔱𝔢𝔯 𝔬𝔉 𝔦𝔉 𝔶𝔬𝔑 𝔤𝔢𝔱 𝔥𝔞𝔠𝔨𝔢𝔮, 𝔦𝔱’𝔖 𝔞 𝔐𝔞𝔱𝔱𝔢𝔯 𝔬𝔉 𝔚𝔥𝔢𝔲.»
-
-```bash
-“Tʜᴇʀᴇ ᴀʀᴇ ᴏᴜʟʏ ᴛWᴏ ᴛʏDᴇS ᴏF ᴄᴏMDᴀᴜɪᴇS: ᴛʜᴏSᴇ ᴛʜᴀᴛ ʜᴀVᴇ ᴘᴇᴇᴜ ʜᴀᴄᴋᴇǫ, ᴀᴜǫ ᴛʜᴏSᴇ ᴛʜᴀᴛ ǫᴏᴜ‘ᴛ ᴋᴜᴏW ɪᴛ ʏᴇᴛ.“
+[01] "The only truly secure system is one that is powered off, cast in a block of concrete, and sealed in a lead-lined room with armed guards—and even then I have my doubts."
+[02] "It's not a matter of if you get hacked, it's a matter of when."
+[03] "There are only two types of companies: those that have been hacked, and those that don't know it yet."
 ```
 
 </div>
