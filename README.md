@@ -51,20 +51,4 @@
   <img src="./assets/mrsam-icons.svg" alt="Mr. SAM Icons" width="100%">
 </p>
 
-
-> 🇺 🇸 🇪   𝘂𝘀𝗲  UsE  𝓾𝓼𝓮   ᴜsᴇ
-
-## 🇺 🇸 🇪   𝘂𝘀𝗲  UsE  𝓾𝓼𝓮   ᴜsᴇ
-
-𝘂𝘀𝗲
-UsE
-𝓾𝓼𝓮
-ᴜsᴇ
-
-```bash
-🇺 🇸 🇪   𝘂𝘀𝗲  UsE  𝓾𝓼𝓮   ᴜsᴇ
-
-```
-
-  
 </div>
